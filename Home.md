@@ -264,7 +264,7 @@ It can always be approached peacefully — it cannot be angered, as kindness is 
 <img width="255" height="252" alt="Ekrano kopija 2025-09-26 151915" src="https://github.com/user-attachments/assets/ba4c86fd-30cd-4009-99cf-dcff9acae5f2" />
 
 
-## **8. Mechanics**
+## **7. Mechanics**
 
 * **Profession System**
 
@@ -310,7 +310,7 @@ Day/night cycle.
 
 **Long-term Bonus**: Has a unique spellcasting bar that other professions do not. This allows the Mage to perform spells.
 
-## **9. Resources**
+## **8. Resources**
 
 * **Gardening Resources**
 
@@ -334,7 +334,7 @@ Day/night cycle.
 
 **Seeds of Life** – Special resource obtained from the Green Blob. Allows planting unique plants related to the regeneration of nature.
 
-## **10. Progression / Rewards**
+## **9. Progression / Rewards**
 
 * **Gardener**
 
@@ -354,7 +354,7 @@ Day/night cycle.
 
 **Level 2 (Advanced Mage)**: Unlocks the spellcasting bar, allowing the player to perform simple spells (fireball, light orb, protective barrier).
 
-## **11. Limitations**
+## **10. Limitations**
 
 * **Profession Progression Limits**
 
